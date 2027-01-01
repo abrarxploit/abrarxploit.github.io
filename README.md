@@ -87,5 +87,5 @@ python3 -m http.server 8000
 Made with curiosity & too much coffee ☕ in Kashmir
 
 ⭐ If you like the design, feel free to star the repo!
-
+ 
 </div>
